@@ -1,0 +1,125 @@
+{
+  "packageId": "enhanced-local-ocr",
+  "version": "1.0.5",
+  "displayNameZh": "增强本地识别包",
+  "displayNameEn": "Enhanced local OCR pack",
+  "estimatedDownloadBytes": 165606098,
+  "capabilities": [
+    "tableStructure",
+    "labReportEnhanced",
+    "multiScalePreprocess",
+    "paddleOCRCoreML",
+    "paddleOCRONNXDetector",
+    "tableStructureModel"
+  ],
+  "files": [
+    {
+      "path": "capabilities.json",
+      "sha256": "e7b6879789b05d8093ac2c07c82200b3680afb70baa60acfd835a36c0961b074",
+      "sizeBytes": 259,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/capabilities.json"
+    },
+    {
+      "path": "ppocrv6_det.onnx",
+      "sha256": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e",
+      "sizeBytes": 9880512,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/ppocrv6_det.onnx"
+    },
+    {
+      "path": "ppocrv6_det.yml",
+      "sha256": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516",
+      "sizeBytes": 885,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/ppocrv6_det.yml"
+    },
+    {
+      "path": "ppocrv4_rec.onnx",
+      "sha256": "5435fd747c9e0efe15a96d0b378d5bd157e9492ed8fd80edf08f30d02fa24634",
+      "sizeBytes": 21159378,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/ppocrv4_rec.onnx"
+    },
+    {
+      "path": "ppocr_keys_v1.txt",
+      "sha256": "d051391881962ec266c4b4ee7b6a493fa2aeabaa2cd9ee369148cf3f6980af99",
+      "sizeBytes": 74949,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/ppocr_keys_v1.txt"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/analytics/coremldata.bin",
+      "sha256": "414ef971d99d38eab18bbdf4f74ce1d354d70237a04d429d7b87f6c4a2fb310a",
+      "sizeBytes": 496,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__analytics__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/coremldata.bin",
+      "sha256": "93e329ff5f77f5117f879e4059c1276a83d3548b18a9adf3cdc0cee4ead07d5a",
+      "sizeBytes": 325,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/metadata.json",
+      "sha256": "4bf300207d40c2cb04f83778c4ba3924122f103f104c2f6351a9208634c554bc",
+      "sizeBytes": 2118,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__metadata.json"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/model/coremldata.bin",
+      "sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+      "sizeBytes": 64,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__model__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/model.espresso.net",
+      "sha256": "50fa9f0ef12107840802f08f2f489acaf8116e0e80483994faea198474860357",
+      "sizeBytes": 92919,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__model.espresso.net"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/model.espresso.shape",
+      "sha256": "4a3aaa95d2c4a14954907164d0ac45f868fb66e78fa2cdb5a3f7d29df66d6bfc",
+      "sizeBytes": 20669,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__model.espresso.shape"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/model.espresso.weights",
+      "sha256": "74bd7650e683a73115360a6bdc55ae0b8dfa9d9f8ded0ab5b38b9a4e833ecf58",
+      "sizeBytes": 113159812,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__model.espresso.weights"
+    },
+    {
+      "path": "PP-OCRv4-Det.mlmodelc/neural_network_optionals/coremldata.bin",
+      "sha256": "5931bd536c4550294a212c6fc8d3c1bee75da817980ba0b671c8603dafb36238",
+      "sizeBytes": 40,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Det.mlmodelc__neural_network_optionals__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Rec.mlmodelc/analytics/coremldata.bin",
+      "sha256": "d681546af774d951c3e4632d124d5a4fa9fc64374b7dcbf8817fbe08a3378d66",
+      "sizeBytes": 243,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Rec.mlmodelc__analytics__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Rec.mlmodelc/coremldata.bin",
+      "sha256": "78d71556263768aca025f5387a0ea6ee8cc1fff39d01bf25c8f7da15aab5a791",
+      "sizeBytes": 339,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Rec.mlmodelc__coremldata.bin"
+    },
+    {
+      "path": "PP-OCRv4-Rec.mlmodelc/metadata.json",
+      "sha256": "de121a7252bfcbbb492a6197c1fa56cbeffaa11c473afe26451ec11db2223db8",
+      "sizeBytes": 2224,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Rec.mlmodelc__metadata.json"
+    },
+    {
+      "path": "PP-OCRv4-Rec.mlmodelc/model.mil",
+      "sha256": "b11c6d1fdd10519b6c204dfa184baa7a9c3131043530042cad664007b5b973bb",
+      "sizeBytes": 134838,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Rec.mlmodelc__model.mil"
+    },
+    {
+      "path": "PP-OCRv4-Rec.mlmodelc/weights/weight.bin",
+      "sha256": "b6d976d9bdfeff55656e1d169bbef042f14819c2922a04ae7e34a4748dee3878",
+      "sizeBytes": 21076056,
+      "url": "https://github.com/seayeh/privacy-policy/releases/download/enhanced-local-ocr-1.0.5/PP-OCRv4-Rec.mlmodelc__weights__weight.bin"
+    }
+  ]
+}
